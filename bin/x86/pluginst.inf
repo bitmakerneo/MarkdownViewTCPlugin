@@ -1,0 +1,5 @@
+[plugininstall]
+description=Lightweight native Markdown viewer (Lister plugin)
+type=wlx
+file=MarkdownView.wlx
+defaultdir=MarkdownView

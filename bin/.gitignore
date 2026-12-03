@@ -1,0 +1,36 @@
+# Compiled binaries and packages
+*.exe
+*.dll
+*.wlx
+*.wlx64
+*.bpl
+*.dcp
+*.dcu
+*.obj
+*.o
+*.rsm
+*.map
+*.zip
+
+# Keep output folder structure if needed
+bin/**
+!bin/**/
+!bin/**/.gitkeep
+!bin/make.cmd
+dcu/**
+!dcu/**/
+!dcu/**/.gitkeep
+
+# Delphi IDE generated & local files
+*.~*
+*.ddp
+*.dsk
+*.stat
+*.dof
+*.cfg
+*.local
+*.identcache
+*.projdata
+*.tvsconfig
+__history/
+__recovery/

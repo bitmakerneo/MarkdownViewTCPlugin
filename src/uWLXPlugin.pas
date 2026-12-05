@@ -10,7 +10,7 @@ interface
 uses
   Windows, Messages, SysUtils, Classes, Graphics, Controls, Forms,
   Dialogs, Menus, Printers, ShellAPI,
-  RichViewCore, MarkdownView;
+  RichViewCoreEngine, RichViewCore, MarkdownView;
 
 // Константы команд Total Commander Lister
 const
